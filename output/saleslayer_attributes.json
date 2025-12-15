@@ -1,0 +1,3418 @@
+{
+  "products": [
+    {
+      "code": "prod_id",
+      "label": "prod_id",
+      "description": null,
+      "dataType": "integer",
+      "entityType": "product",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "prod_id",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 18446744073709552000
+      }
+    },
+    {
+      "code": "prod_ref",
+      "label": "SKU",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "SKU",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "prod_title",
+      "label": "Nombre Comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Nombre Comercial",
+        "type": "string"
+      }
+    },
+    {
+      "code": "cat_ref",
+      "label": "Referencia de categoría",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Referencia de categoría",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "prod_stat",
+      "label": "Estatus",
+      "description": null,
+      "dataType": "list",
+      "entityType": "product",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": [
+          "v",
+          "i",
+          "d",
+          "r"
+        ],
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Estatus",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "v",
+          "i",
+          "d",
+          "r"
+        ]
+      }
+    },
+    {
+      "code": "prod_description",
+      "label": "Nombre Facturación",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Nombre Facturación",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_modify",
+      "label": "prod_modify",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "prod_modify",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "prod_creation",
+      "label": "prod_creation",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "prod_creation",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "prod_image",
+      "label": "Fotografía web",
+      "description": null,
+      "dataType": "media",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Fotografía web",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "prod_tags",
+      "label": "Etiquetas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Etiquetas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_codigosat",
+      "label": "Código SAT",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Código SAT",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_uomsat",
+      "label": "UOM SAT",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "UOM SAT",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_paisdeorigen",
+      "label": "País de origen",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "País de origen",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_unidaddemedida",
+      "label": "Unidad de medida",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Unidad de medida",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_pesokgempaqueindivid",
+      "label": "Peso Individual (kg)",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Peso Individual (kg)",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_largoempaquemas",
+      "label": "Largo Individual",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Largo Individual",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_anchoempaquemas",
+      "label": "Ancho Individual",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Ancho Individual",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_alturaempaquemas",
+      "label": "Altura Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Altura Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_fotografiaaltaresolpar",
+      "label": "Imagen alta resolución",
+      "description": null,
+      "dataType": "media",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Imagen alta resolución",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "prod_skuconprefijo",
+      "label": "SKU (sin prefijo)",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "SKU (sin prefijo)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_atributos",
+      "label": "Atributos",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Atributos",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_caracteristicastecni",
+      "label": "Características técnicas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Características técnicas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_usosyrecomendacio",
+      "label": "Usos y recomendaciones",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Usos y recomendaciones",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_garantia",
+      "label": "Garantía",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Garantía",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_patentes",
+      "label": "Patentes",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Patentes",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_multiplodecompra",
+      "label": "Múltiplo de compra",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Múltiplo de compra",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_certificacioneslinkdes",
+      "label": "Certificaciones (link descarga)",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Certificaciones (link descarga)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_codigodebarrasmas",
+      "label": "Código de Barras Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Código de Barras Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_folleto",
+      "label": "Landing page",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "url"
+      },
+      "raw": {
+        "title": "Landing page",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "url"
+      }
+    },
+    {
+      "code": "prod_landingpagelink",
+      "label": "Landing Page (link)",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Landing Page (link)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_certificaciones",
+      "label": "Certificaciones",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "url"
+      },
+      "raw": {
+        "title": "Certificaciones",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "url"
+      }
+    },
+    {
+      "code": "prod_codigodebarrase",
+      "label": "Código de barras each",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Código de barras each",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_deventaenmexico",
+      "label": "De venta en México",
+      "description": null,
+      "dataType": "boolean",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "De venta en México",
+        "type": [
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_largomaster",
+      "label": "Largo Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Largo Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_anchomaster",
+      "label": "Ancho Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Ancho Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_pesomasterkg",
+      "label": "Peso Master (kg)",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Peso Master (kg)",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_alturaindividual",
+      "label": "Altura Individual",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Altura Individual",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_fichadeproducto",
+      "label": "Ficha de producto",
+      "description": null,
+      "dataType": "file",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "file"
+      },
+      "raw": {
+        "title": "Ficha de producto",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "file"
+      }
+    },
+    {
+      "code": "prod_instructivo",
+      "label": "Instructivo",
+      "description": null,
+      "dataType": "file",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "file"
+      },
+      "raw": {
+        "title": "Instructivo",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "file"
+      }
+    },
+    {
+      "code": "prod_clase",
+      "label": "Clase",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Clase",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_subclase",
+      "label": "Subclase",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Subclase",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_narrativacomerc",
+      "label": "NotiCoflex",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "url"
+      },
+      "raw": {
+        "title": "NotiCoflex",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "url"
+      }
+    },
+    {
+      "code": "prod_contenidoenriquec",
+      "label": "Contenido enriquecido",
+      "description": null,
+      "dataType": "media",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Contenido enriquecido",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "prod_narrativacomerc1",
+      "label": "Narrativa comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Narrativa comercial",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_narrativaparausuariofi",
+      "label": "Narrativa para usuario final",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Narrativa para usuario final",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_descripcioncomerc",
+      "label": "Descripción comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Descripción comercial",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_marcacomercial",
+      "label": "Marca Comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Marca Comercial",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_canalesdesalida",
+      "label": "Canales de salida",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Canales de salida",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_imagendeproducto",
+      "label": "Imagen de producto",
+      "description": null,
+      "dataType": "media",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Imagen de producto",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "Variants",
+      "label": "Variants",
+      "description": null,
+      "dataType": "array",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "$ref": "/metadata/9304/Variant"
+        }
+      }
+    },
+    {
+      "code": "AttributeSets",
+      "label": "AttributeSets",
+      "description": null,
+      "dataType": "array",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "$ref": "/metadata/9304/AttributeSet"
+        }
+      }
+    },
+    {
+      "code": "frmt_id",
+      "label": "frmt_id",
+      "description": null,
+      "dataType": "integer",
+      "entityType": "product",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_id",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 18446744073709552000
+      }
+    },
+    {
+      "code": "frmt_stat",
+      "label": "Estado",
+      "description": null,
+      "dataType": "list",
+      "entityType": "product",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": [
+          "V",
+          "I",
+          "D",
+          "R"
+        ],
+        "default": "R",
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Estado",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "V",
+          "I",
+          "D",
+          "R"
+        ],
+        "default": "R"
+      }
+    },
+    {
+      "code": "frmt_ref",
+      "label": "Referencia de variante",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Referencia de variante",
+        "type": "string",
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "frmt_tags",
+      "label": "Etiquetas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Etiquetas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "frmt_modify",
+      "label": "frmt_modify",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_modify",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "frmt_creation",
+      "label": "frmt_creation",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "product",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_creation",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "code": "cat_id",
+      "label": "cat_id",
+      "description": null,
+      "dataType": "integer",
+      "entityType": "category",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "cat_id",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 4294967295
+      }
+    },
+    {
+      "code": "cat_ref",
+      "label": "Referencia de categoría",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Referencia de categoría",
+        "type": "string",
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "cat_title",
+      "label": "Nombre de la categoría",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Nombre de la categoría",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "cat_parent_ref",
+      "label": "Nombre categoría padre",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Nombre categoría padre",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "cat_stat",
+      "label": "Estado",
+      "description": null,
+      "dataType": "list",
+      "entityType": "category",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": [
+          "v",
+          "i",
+          "d",
+          "r"
+        ],
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Estado",
+        "type": "string",
+        "enum": [
+          "v",
+          "i",
+          "d",
+          "r"
+        ]
+      }
+    },
+    {
+      "code": "cat_description",
+      "label": "Descripción de categoría",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Descripción de categoría",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "cat_modify",
+      "label": "cat_modify",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "cat_modify",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "cat_creation",
+      "label": "cat_creation",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "cat_creation",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "cat_image",
+      "label": "Imagen de categoría",
+      "description": null,
+      "dataType": "media",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Imagen de categoría",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "cat_tags",
+      "label": "Etiquetas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Etiquetas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "cat_referenciadecatego",
+      "label": "Referencia categoría padre",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Referencia categoría padre",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "Products",
+      "label": "Products",
+      "description": null,
+      "dataType": "array",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "$ref": "/metadata/9304/Product"
+        }
+      }
+    },
+    {
+      "code": "prod_id",
+      "label": "prod_id",
+      "description": null,
+      "dataType": "integer",
+      "entityType": "category",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "prod_id",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 18446744073709552000
+      }
+    },
+    {
+      "code": "prod_ref",
+      "label": "SKU",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "SKU",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "prod_title",
+      "label": "Nombre Comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Nombre Comercial",
+        "type": "string"
+      }
+    },
+    {
+      "code": "prod_stat",
+      "label": "Estatus",
+      "description": null,
+      "dataType": "list",
+      "entityType": "category",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": [
+          "v",
+          "i",
+          "d",
+          "r"
+        ],
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Estatus",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "v",
+          "i",
+          "d",
+          "r"
+        ]
+      }
+    },
+    {
+      "code": "prod_description",
+      "label": "Nombre Facturación",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Nombre Facturación",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_modify",
+      "label": "prod_modify",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "prod_modify",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "prod_creation",
+      "label": "prod_creation",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "prod_creation",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "prod_image",
+      "label": "Fotografía web",
+      "description": null,
+      "dataType": "media",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Fotografía web",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "prod_tags",
+      "label": "Etiquetas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Etiquetas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_codigosat",
+      "label": "Código SAT",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Código SAT",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_uomsat",
+      "label": "UOM SAT",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "UOM SAT",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_paisdeorigen",
+      "label": "País de origen",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "País de origen",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_unidaddemedida",
+      "label": "Unidad de medida",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Unidad de medida",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_pesokgempaqueindivid",
+      "label": "Peso Individual (kg)",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Peso Individual (kg)",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_largoempaquemas",
+      "label": "Largo Individual",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Largo Individual",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_anchoempaquemas",
+      "label": "Ancho Individual",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Ancho Individual",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_alturaempaquemas",
+      "label": "Altura Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Altura Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_fotografiaaltaresolpar",
+      "label": "Imagen alta resolución",
+      "description": null,
+      "dataType": "media",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Imagen alta resolución",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "prod_skuconprefijo",
+      "label": "SKU (sin prefijo)",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "SKU (sin prefijo)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_atributos",
+      "label": "Atributos",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Atributos",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_caracteristicastecni",
+      "label": "Características técnicas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Características técnicas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_usosyrecomendacio",
+      "label": "Usos y recomendaciones",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Usos y recomendaciones",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_garantia",
+      "label": "Garantía",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Garantía",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_patentes",
+      "label": "Patentes",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Patentes",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_multiplodecompra",
+      "label": "Múltiplo de compra",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Múltiplo de compra",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_certificacioneslinkdes",
+      "label": "Certificaciones (link descarga)",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Certificaciones (link descarga)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_codigodebarrasmas",
+      "label": "Código de Barras Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Código de Barras Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_folleto",
+      "label": "Landing page",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "url"
+      },
+      "raw": {
+        "title": "Landing page",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "url"
+      }
+    },
+    {
+      "code": "prod_landingpagelink",
+      "label": "Landing Page (link)",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Landing Page (link)",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_certificaciones",
+      "label": "Certificaciones",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "url"
+      },
+      "raw": {
+        "title": "Certificaciones",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "url"
+      }
+    },
+    {
+      "code": "prod_codigodebarrase",
+      "label": "Código de barras each",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Código de barras each",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_deventaenmexico",
+      "label": "De venta en México",
+      "description": null,
+      "dataType": "boolean",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "De venta en México",
+        "type": [
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_largomaster",
+      "label": "Largo Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Largo Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_anchomaster",
+      "label": "Ancho Master",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Ancho Master",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_pesomasterkg",
+      "label": "Peso Master (kg)",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Peso Master (kg)",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_alturaindividual",
+      "label": "Altura Individual",
+      "description": null,
+      "dataType": "decimal",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Altura Individual",
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_fichadeproducto",
+      "label": "Ficha de producto",
+      "description": null,
+      "dataType": "file",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "file"
+      },
+      "raw": {
+        "title": "Ficha de producto",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "file"
+      }
+    },
+    {
+      "code": "prod_instructivo",
+      "label": "Instructivo",
+      "description": null,
+      "dataType": "file",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "file"
+      },
+      "raw": {
+        "title": "Instructivo",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "file"
+      }
+    },
+    {
+      "code": "prod_clase",
+      "label": "Clase",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Clase",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_subclase",
+      "label": "Subclase",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Subclase",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_narrativacomerc",
+      "label": "NotiCoflex",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "url"
+      },
+      "raw": {
+        "title": "NotiCoflex",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "url"
+      }
+    },
+    {
+      "code": "prod_contenidoenriquec",
+      "label": "Contenido enriquecido",
+      "description": null,
+      "dataType": "media",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Contenido enriquecido",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "prod_narrativacomerc1",
+      "label": "Narrativa comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Narrativa comercial",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_narrativaparausuariofi",
+      "label": "Narrativa para usuario final",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Narrativa para usuario final",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_descripcioncomerc",
+      "label": "Descripción comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Descripción comercial",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "prod_marcacomercial",
+      "label": "Marca Comercial",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Marca Comercial",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_canalesdesalida",
+      "label": "Canales de salida",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "checklist"
+      },
+      "raw": {
+        "title": "Canales de salida",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "checklist"
+      }
+    },
+    {
+      "code": "prod_imagendeproducto",
+      "label": "Imagen de producto",
+      "description": null,
+      "dataType": "media",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "image_pack"
+      },
+      "raw": {
+        "title": "Imagen de producto",
+        "type": "object",
+        "properties": {
+          "information": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Vd",
+              "Up",
+              "Ok",
+              "Re",
+              "Er",
+              "Dv"
+            ]
+          },
+          "modifiedOn": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "x-custom-type": "image_pack"
+      }
+    },
+    {
+      "code": "Variants",
+      "label": "Variants",
+      "description": null,
+      "dataType": "array",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "$ref": "/metadata/9304/Variant"
+        }
+      }
+    },
+    {
+      "code": "AttributeSets",
+      "label": "AttributeSets",
+      "description": null,
+      "dataType": "array",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "$ref": "/metadata/9304/AttributeSet"
+        }
+      }
+    },
+    {
+      "code": "frmt_id",
+      "label": "frmt_id",
+      "description": null,
+      "dataType": "integer",
+      "entityType": "category",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_id",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 18446744073709552000
+      }
+    },
+    {
+      "code": "frmt_stat",
+      "label": "Estado",
+      "description": null,
+      "dataType": "list",
+      "entityType": "category",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": [
+          "V",
+          "I",
+          "D",
+          "R"
+        ],
+        "default": "R",
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Estado",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "V",
+          "I",
+          "D",
+          "R"
+        ],
+        "default": "R"
+      }
+    },
+    {
+      "code": "frmt_ref",
+      "label": "Referencia de variante",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Referencia de variante",
+        "type": "string",
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "frmt_tags",
+      "label": "Etiquetas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Etiquetas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "frmt_modify",
+      "label": "frmt_modify",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_modify",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "frmt_creation",
+      "label": "frmt_creation",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "category",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_creation",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    }
+  ],
+  "variants": [
+    {
+      "code": "frmt_id",
+      "label": "frmt_id",
+      "description": null,
+      "dataType": "integer",
+      "entityType": "variant",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_id",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 18446744073709552000
+      }
+    },
+    {
+      "code": "frmt_stat",
+      "label": "Estado",
+      "description": null,
+      "dataType": "list",
+      "entityType": "variant",
+      "isSystemField": true,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": [
+          "V",
+          "I",
+          "D",
+          "R"
+        ],
+        "default": "R",
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Estado",
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "V",
+          "I",
+          "D",
+          "R"
+        ],
+        "default": "R"
+      }
+    },
+    {
+      "code": "prod_ref",
+      "label": "Referencia de producto",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "variant",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Referencia de producto",
+        "type": [
+          "string",
+          "null"
+        ],
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "frmt_ref",
+      "label": "Referencia de variante",
+      "description": null,
+      "dataType": "reference",
+      "entityType": "variant",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": false,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": "reference"
+      },
+      "raw": {
+        "title": "Referencia de variante",
+        "type": "string",
+        "x-custom-type": "reference"
+      }
+    },
+    {
+      "code": "frmt_tags",
+      "label": "Etiquetas",
+      "description": null,
+      "dataType": "string",
+      "entityType": "variant",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": null,
+        "customType": null
+      },
+      "raw": {
+        "title": "Etiquetas",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    {
+      "code": "frmt_modify",
+      "label": "frmt_modify",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "variant",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_modify",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    },
+    {
+      "code": "frmt_creation",
+      "label": "frmt_creation",
+      "description": null,
+      "dataType": "datetime",
+      "entityType": "variant",
+      "isSystemField": false,
+      "config": {
+        "required": false,
+        "nullable": true,
+        "enum": null,
+        "default": null,
+        "format": "date-time",
+        "customType": null
+      },
+      "raw": {
+        "title": "frmt_creation",
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date-time"
+      }
+    }
+  ],
+  "customEntities": [],
+  "rawMetadata": {
+    "products": "{\n  \"value\": [\n    {\n      \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n      \"$id\": \"/metadata/9304/Product\",\n      \"type\": \"object\",\n      \"title\": \"Product\",\n      \"description\": \"Product context metadata definition\",\n      \"default\": {\n        \"culture\": \"es\"\n      },\n      \"properties\": {\n        \"prod_id\": {\n          \"title\": \"prod_id\",\n          \"type\": \"integer\",\n          \"minimum\": 0,\n          \"maximum\": 18446744073709551615\n        },\n        \"prod_ref\": {\n          \"title\": \"SKU\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"prod_title\": {\n          \"title\": \"Nombre Comercial\",\n          \"type\": \"string\"\n        },\n        \"cat_ref\": {\n          \"title\": \"Referencia de categoría\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"prod_stat\": {\n          \"title\": \"Estatus\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"enum\": [\n            \"v\",\n            \"i\",\n            \"d\",\n            \"r\"\n          ]\n        },\n        \"prod_description\": {\n          \"title\": \"Nombre Facturación\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_modify\": {\n          \"title\": \"prod_modify\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"prod_creation\": {\n          \"title\": \"prod_creation\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"prod_image\": {\n          \"title\": \"Fotografía web\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"prod_tags\": {\n          \"title\": \"Etiquetas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_codigosat\": {\n          \"title\": \"Código SAT\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_uomsat\": {\n          \"title\": \"UOM SAT\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_paisdeorigen\": {\n          \"title\": \"País de origen\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_unidaddemedida\": {\n          \"title\": \"Unidad de medida\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_pesokgempaqueindivid\": {\n          \"title\": \"Peso Individual (kg)\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_largoempaquemas\": {\n          \"title\": \"Largo Individual\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_anchoempaquemas\": {\n          \"title\": \"Ancho Individual\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_alturaempaquemas\": {\n          \"title\": \"Altura Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_fotografiaaltaresolpar\": {\n          \"title\": \"Imagen alta resolución\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"prod_skuconprefijo\": {\n          \"title\": \"SKU (sin prefijo)\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_atributos\": {\n          \"title\": \"Atributos\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_caracteristicastecni\": {\n          \"title\": \"Características técnicas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_usosyrecomendacio\": {\n          \"title\": \"Usos y recomendaciones\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_garantia\": {\n          \"title\": \"Garantía\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_patentes\": {\n          \"title\": \"Patentes\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_multiplodecompra\": {\n          \"title\": \"Múltiplo de compra\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_certificacioneslinkdes\": {\n          \"title\": \"Certificaciones (link descarga)\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_codigodebarrasmas\": {\n          \"title\": \"Código de Barras Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_folleto\": {\n          \"title\": \"Landing page\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"url\"\n        },\n        \"prod_landingpagelink\": {\n          \"title\": \"Landing Page (link)\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_certificaciones\": {\n          \"title\": \"Certificaciones\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"url\"\n        },\n        \"prod_codigodebarrase\": {\n          \"title\": \"Código de barras each\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_deventaenmexico\": {\n          \"title\": \"De venta en México\",\n          \"type\": [\n            \"boolean\",\n            \"null\"\n          ]\n        },\n        \"prod_largomaster\": {\n          \"title\": \"Largo Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_anchomaster\": {\n          \"title\": \"Ancho Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_pesomasterkg\": {\n          \"title\": \"Peso Master (kg)\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_alturaindividual\": {\n          \"title\": \"Altura Individual\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_fichadeproducto\": {\n          \"title\": \"Ficha de producto\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"file\"\n        },\n        \"prod_instructivo\": {\n          \"title\": \"Instructivo\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"file\"\n        },\n        \"prod_clase\": {\n          \"title\": \"Clase\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_subclase\": {\n          \"title\": \"Subclase\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_narrativacomerc\": {\n          \"title\": \"NotiCoflex\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"url\"\n        },\n        \"prod_contenidoenriquec\": {\n          \"title\": \"Contenido enriquecido\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"prod_narrativacomerc1\": {\n          \"title\": \"Narrativa comercial\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_narrativaparausuariofi\": {\n          \"title\": \"Narrativa para usuario final\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_descripcioncomerc\": {\n          \"title\": \"Descripción comercial\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_marcacomercial\": {\n          \"title\": \"Marca Comercial\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_canalesdesalida\": {\n          \"title\": \"Canales de salida\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_imagendeproducto\": {\n          \"title\": \"Imagen de producto\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"Variants\": {\n          \"type\": [\n            \"array\",\n            \"null\"\n          ],\n          \"items\": {\n            \"$ref\": \"/metadata/9304/Variant\"\n          }\n        },\n        \"AttributeSets\": {\n          \"type\": [\n            \"array\",\n            \"null\"\n          ],\n          \"items\": {\n            \"$ref\": \"/metadata/9304/AttributeSet\"\n          }\n        }\n      },\n      \"required\": [\n        \"prod_title\",\n        \"prod_id\"\n      ],\n      \"x-storage-object-name\": \"products\",\n      \"x-storage-object-identifier-attribute\": \"prod_id\",\n      \"x-storage-object-status-attribute\": \"prod_stat\",\n      \"x-storage-object-reference-attribute\": \"prod_ref\"\n    },\n    {\n      \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n      \"$id\": \"/metadata/9304/Variant\",\n      \"type\": \"object\",\n      \"title\": \"Variant\",\n      \"description\": \"Variant context metadata definition\",\n      \"default\": {\n        \"culture\": \"es\"\n      },\n      \"properties\": {\n        \"frmt_id\": {\n          \"title\": \"frmt_id\",\n          \"type\": \"integer\",\n          \"minimum\": 0,\n          \"maximum\": 18446744073709551615\n        },\n        \"frmt_stat\": {\n          \"title\": \"Estado\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"enum\": [\n            \"V\",\n            \"I\",\n            \"D\",\n            \"R\"\n          ],\n          \"default\": \"R\"\n        },\n        \"prod_ref\": {\n          \"title\": \"Referencia de producto\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"frmt_ref\": {\n          \"title\": \"Referencia de variante\",\n          \"type\": \"string\",\n          \"x-custom-type\": \"reference\"\n        },\n        \"frmt_tags\": {\n          \"title\": \"Etiquetas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"frmt_modify\": {\n          \"title\": \"frmt_modify\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"frmt_creation\": {\n          \"title\": \"frmt_creation\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        }\n      },\n      \"required\": [\n        \"frmt_ref\",\n        \"frmt_id\"\n      ],\n      \"x-storage-object-name\": \"product_formats\",\n      \"x-storage-object-identifier-attribute\": \"frmt_id\",\n      \"x-storage-object-status-attribute\": \"frmt_stat\",\n      \"x-storage-object-reference-attribute\": \"frmt_ref\"\n    }\n  ],\n  \"readLink\": {\n    \"uri\": \"https://api2.saleslayer.com/rest/Catalog/Products/$metadata\"\n  }\n}",
+    "categories": "{\n  \"value\": [\n    {\n      \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n      \"$id\": \"/metadata/9304/Category\",\n      \"type\": \"object\",\n      \"title\": \"Category\",\n      \"description\": \"Category context metadata definition\",\n      \"default\": {\n        \"culture\": \"es\"\n      },\n      \"properties\": {\n        \"cat_id\": {\n          \"title\": \"cat_id\",\n          \"type\": \"integer\",\n          \"minimum\": 0,\n          \"maximum\": 4294967295\n        },\n        \"cat_ref\": {\n          \"title\": \"Referencia de categoría\",\n          \"type\": \"string\",\n          \"x-custom-type\": \"reference\"\n        },\n        \"cat_title\": {\n          \"title\": \"Nombre de la categoría\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"cat_parent_ref\": {\n          \"title\": \"Nombre categoría padre\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"cat_stat\": {\n          \"title\": \"Estado\",\n          \"type\": \"string\",\n          \"enum\": [\n            \"v\",\n            \"i\",\n            \"d\",\n            \"r\"\n          ]\n        },\n        \"cat_description\": {\n          \"title\": \"Descripción de categoría\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"cat_modify\": {\n          \"title\": \"cat_modify\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"cat_creation\": {\n          \"title\": \"cat_creation\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"cat_image\": {\n          \"title\": \"Imagen de categoría\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"cat_tags\": {\n          \"title\": \"Etiquetas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"cat_referenciadecatego\": {\n          \"title\": \"Referencia categoría padre\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"Products\": {\n          \"type\": [\n            \"array\",\n            \"null\"\n          ],\n          \"items\": {\n            \"$ref\": \"/metadata/9304/Product\"\n          }\n        }\n      },\n      \"required\": [\n        \"cat_ref\",\n        \"cat_id\"\n      ],\n      \"x-storage-object-name\": \"catalogue\",\n      \"x-storage-object-identifier-attribute\": \"cat_id\",\n      \"x-storage-object-status-attribute\": \"cat_stat\",\n      \"x-storage-object-reference-attribute\": \"cat_ref\"\n    },\n    {\n      \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n      \"$id\": \"/metadata/9304/Product\",\n      \"type\": \"object\",\n      \"title\": \"Product\",\n      \"description\": \"Product context metadata definition\",\n      \"default\": {\n        \"culture\": \"es\"\n      },\n      \"properties\": {\n        \"prod_id\": {\n          \"title\": \"prod_id\",\n          \"type\": \"integer\",\n          \"minimum\": 0,\n          \"maximum\": 18446744073709551615\n        },\n        \"prod_ref\": {\n          \"title\": \"SKU\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"prod_title\": {\n          \"title\": \"Nombre Comercial\",\n          \"type\": \"string\"\n        },\n        \"cat_ref\": {\n          \"title\": \"Referencia de categoría\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"prod_stat\": {\n          \"title\": \"Estatus\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"enum\": [\n            \"v\",\n            \"i\",\n            \"d\",\n            \"r\"\n          ]\n        },\n        \"prod_description\": {\n          \"title\": \"Nombre Facturación\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_modify\": {\n          \"title\": \"prod_modify\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"prod_creation\": {\n          \"title\": \"prod_creation\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"prod_image\": {\n          \"title\": \"Fotografía web\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"prod_tags\": {\n          \"title\": \"Etiquetas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_codigosat\": {\n          \"title\": \"Código SAT\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_uomsat\": {\n          \"title\": \"UOM SAT\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_paisdeorigen\": {\n          \"title\": \"País de origen\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_unidaddemedida\": {\n          \"title\": \"Unidad de medida\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_pesokgempaqueindivid\": {\n          \"title\": \"Peso Individual (kg)\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_largoempaquemas\": {\n          \"title\": \"Largo Individual\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_anchoempaquemas\": {\n          \"title\": \"Ancho Individual\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_alturaempaquemas\": {\n          \"title\": \"Altura Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_fotografiaaltaresolpar\": {\n          \"title\": \"Imagen alta resolución\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"prod_skuconprefijo\": {\n          \"title\": \"SKU (sin prefijo)\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_atributos\": {\n          \"title\": \"Atributos\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_caracteristicastecni\": {\n          \"title\": \"Características técnicas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_usosyrecomendacio\": {\n          \"title\": \"Usos y recomendaciones\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_garantia\": {\n          \"title\": \"Garantía\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_patentes\": {\n          \"title\": \"Patentes\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_multiplodecompra\": {\n          \"title\": \"Múltiplo de compra\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_certificacioneslinkdes\": {\n          \"title\": \"Certificaciones (link descarga)\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_codigodebarrasmas\": {\n          \"title\": \"Código de Barras Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_folleto\": {\n          \"title\": \"Landing page\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"url\"\n        },\n        \"prod_landingpagelink\": {\n          \"title\": \"Landing Page (link)\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_certificaciones\": {\n          \"title\": \"Certificaciones\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"url\"\n        },\n        \"prod_codigodebarrase\": {\n          \"title\": \"Código de barras each\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_deventaenmexico\": {\n          \"title\": \"De venta en México\",\n          \"type\": [\n            \"boolean\",\n            \"null\"\n          ]\n        },\n        \"prod_largomaster\": {\n          \"title\": \"Largo Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_anchomaster\": {\n          \"title\": \"Ancho Master\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_pesomasterkg\": {\n          \"title\": \"Peso Master (kg)\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_alturaindividual\": {\n          \"title\": \"Altura Individual\",\n          \"type\": [\n            \"number\",\n            \"null\"\n          ]\n        },\n        \"prod_fichadeproducto\": {\n          \"title\": \"Ficha de producto\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"file\"\n        },\n        \"prod_instructivo\": {\n          \"title\": \"Instructivo\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"file\"\n        },\n        \"prod_clase\": {\n          \"title\": \"Clase\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_subclase\": {\n          \"title\": \"Subclase\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_narrativacomerc\": {\n          \"title\": \"NotiCoflex\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"url\"\n        },\n        \"prod_contenidoenriquec\": {\n          \"title\": \"Contenido enriquecido\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"prod_narrativacomerc1\": {\n          \"title\": \"Narrativa comercial\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_narrativaparausuariofi\": {\n          \"title\": \"Narrativa para usuario final\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_descripcioncomerc\": {\n          \"title\": \"Descripción comercial\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"prod_marcacomercial\": {\n          \"title\": \"Marca Comercial\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_canalesdesalida\": {\n          \"title\": \"Canales de salida\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"checklist\"\n        },\n        \"prod_imagendeproducto\": {\n          \"title\": \"Imagen de producto\",\n          \"type\": \"object\",\n          \"properties\": {\n            \"information\": {\n              \"type\": \"string\"\n            },\n            \"reference\": {\n              \"type\": \"string\"\n            },\n            \"status\": {\n              \"type\": \"string\",\n              \"enum\": [\n                \"Vd\",\n                \"Up\",\n                \"Ok\",\n                \"Re\",\n                \"Er\",\n                \"Dv\"\n              ]\n            },\n            \"modifiedOn\": {\n              \"type\": \"string\",\n              \"format\": \"date-time\"\n            }\n          },\n          \"x-custom-type\": \"image_pack\"\n        },\n        \"Variants\": {\n          \"type\": [\n            \"array\",\n            \"null\"\n          ],\n          \"items\": {\n            \"$ref\": \"/metadata/9304/Variant\"\n          }\n        },\n        \"AttributeSets\": {\n          \"type\": [\n            \"array\",\n            \"null\"\n          ],\n          \"items\": {\n            \"$ref\": \"/metadata/9304/AttributeSet\"\n          }\n        }\n      },\n      \"required\": [\n        \"prod_title\",\n        \"prod_id\"\n      ],\n      \"x-storage-object-name\": \"products\",\n      \"x-storage-object-identifier-attribute\": \"prod_id\",\n      \"x-storage-object-status-attribute\": \"prod_stat\",\n      \"x-storage-object-reference-attribute\": \"prod_ref\"\n    },\n    {\n      \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n      \"$id\": \"/metadata/9304/Variant\",\n      \"type\": \"object\",\n      \"title\": \"Variant\",\n      \"description\": \"Variant context metadata definition\",\n      \"default\": {\n        \"culture\": \"es\"\n      },\n      \"properties\": {\n        \"frmt_id\": {\n          \"title\": \"frmt_id\",\n          \"type\": \"integer\",\n          \"minimum\": 0,\n          \"maximum\": 18446744073709551615\n        },\n        \"frmt_stat\": {\n          \"title\": \"Estado\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"enum\": [\n            \"V\",\n            \"I\",\n            \"D\",\n            \"R\"\n          ],\n          \"default\": \"R\"\n        },\n        \"prod_ref\": {\n          \"title\": \"Referencia de producto\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"frmt_ref\": {\n          \"title\": \"Referencia de variante\",\n          \"type\": \"string\",\n          \"x-custom-type\": \"reference\"\n        },\n        \"frmt_tags\": {\n          \"title\": \"Etiquetas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"frmt_modify\": {\n          \"title\": \"frmt_modify\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"frmt_creation\": {\n          \"title\": \"frmt_creation\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        }\n      },\n      \"required\": [\n        \"frmt_ref\",\n        \"frmt_id\"\n      ],\n      \"x-storage-object-name\": \"product_formats\",\n      \"x-storage-object-identifier-attribute\": \"frmt_id\",\n      \"x-storage-object-status-attribute\": \"frmt_stat\",\n      \"x-storage-object-reference-attribute\": \"frmt_ref\"\n    }\n  ],\n  \"readLink\": {\n    \"uri\": \"https://api2.saleslayer.com/rest/Catalog/Categories/$metadata\"\n  }\n}",
+    "variants": "{\n  \"value\": [\n    {\n      \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n      \"$id\": \"/metadata/9304/Variant\",\n      \"type\": \"object\",\n      \"title\": \"Variant\",\n      \"description\": \"Variant context metadata definition\",\n      \"default\": {\n        \"culture\": \"es\"\n      },\n      \"properties\": {\n        \"frmt_id\": {\n          \"title\": \"frmt_id\",\n          \"type\": \"integer\",\n          \"minimum\": 0,\n          \"maximum\": 18446744073709551615\n        },\n        \"frmt_stat\": {\n          \"title\": \"Estado\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"enum\": [\n            \"V\",\n            \"I\",\n            \"D\",\n            \"R\"\n          ],\n          \"default\": \"R\"\n        },\n        \"prod_ref\": {\n          \"title\": \"Referencia de producto\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"x-custom-type\": \"reference\"\n        },\n        \"frmt_ref\": {\n          \"title\": \"Referencia de variante\",\n          \"type\": \"string\",\n          \"x-custom-type\": \"reference\"\n        },\n        \"frmt_tags\": {\n          \"title\": \"Etiquetas\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ]\n        },\n        \"frmt_modify\": {\n          \"title\": \"frmt_modify\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        },\n        \"frmt_creation\": {\n          \"title\": \"frmt_creation\",\n          \"type\": [\n            \"string\",\n            \"null\"\n          ],\n          \"format\": \"date-time\"\n        }\n      },\n      \"required\": [\n        \"frmt_ref\",\n        \"frmt_id\"\n      ],\n      \"x-storage-object-name\": \"product_formats\",\n      \"x-storage-object-identifier-attribute\": \"frmt_id\",\n      \"x-storage-object-status-attribute\": \"frmt_stat\",\n      \"x-storage-object-reference-attribute\": \"frmt_ref\"\n    }\n  ],\n  \"readLink\": {\n    \"uri\": \"https://api2.saleslayer.com/rest/Catalog/Variants/$metadata\"\n  }\n}"
+  },
+  "metadata": {
+    "extractionDate": "2025-12-15T13:27:42.246Z",
+    "apiVersion": "2.0 (OData v4.01)",
+    "baseUrl": "https://api2.saleslayer.com/rest/Catalog",
+    "language": "es"
+  }
+}

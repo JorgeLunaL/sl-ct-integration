@@ -1,0 +1,124 @@
+﻿sl_category_id,sl_category_name,ct_category_key,ct_parent_key
+C05.07,Ventilación Activa,05-07,05
+C10.05,Ventila Ducto,10-05,10
+C06.08,Valvulería de Agua,06-08,06
+C06,Válvulas y Accesorios para Tubería de Agua,06,COFLEX
+C02.13,Válvulas de Esfera Gas Premium,02-13,02
+C02.12,Válvulas de Esfera Gas Básica,02-12,02
+C04.04,Válvulas de Descarga,04-04,04
+C04.03,Válvulas de Admisión,04-03,04
+C13.01,Tubería PEX,13-01,13
+C12.01,Tubería Multicapa PE-AL-PE Agua,12-01,12
+C14.01,Tubería Multicapa Gas,14-01,14
+C03.05,Tampas para Lavabo / Fregadero,03-05,03
+C05.06,Trampas de Grasa,05-06,05
+C13.08,Soportería para Tubería PEX,13-08,13
+C07.03,Sobre Cubierta,07-03,07
+C13,Sistema de Tubería PEX Coflex PRO Agua,13,COFLEX
+C12,Sistema de Tubería Multicapa Coflex PRO Agua,12,COFLEX
+C14,Sistema de Tubería Coflex PRO Gas,14,COFLEX
+C05.05,Sistema de Trampa para Coladeras,05-05,05
+C02.11,Repuestos para Boiler,02-11,02
+C07.07,Repuestos,07-07,07
+C05.04,Rejillas y Accesorios para Coladeras,05-04,05
+C02.10,Reguladores y Válvulas para Tanque de Gas,02-10,02
+C05.03,Registros y Válvula Check,05-03,05
+C09.09,Regaderas Tradicionales,09-09,09
+C07.05,Regadera,07-05,07
+C07.01,Refrigerador,07-01,07
+C09.07,Refacciones para Grifería,09-07,09
+C14.04,Refacciones,14-04,14
+C04.11,Promocional,04-11,04
+C14.06,Promocional,04-11,04
+C04,Productos para Sanitario,04,COFLEX
+C03,Productos para Lavabo y Fregadero,03,COFLEX
+C02,Productos para Gas,02,COFLEX
+C05,Productos para Drenaje Sanitario,05,COFLEX
+C04.05,Peras de Descarga,04-05,04
+C03.04,Paquetes de Instalación,03-04,03
+C14.05,Paquetes de Instalación,03-04,03
+C01.16,Paquete de Instalación,02-09,02
+C02.09,Paquete de Instalación,02-09,02
+C04.09,Paquete de Instalación,02-09,02
+C01.15,Paquete Constructor,01-15,01
+C04.10,Paquete Constructor,01-15,01
+C06.09,Medidor de Tinaco,06-09,06
+C04.06,Manivelas y botones,04-06,04
+C13.07,Manifolds,13-07,13
+C09.06,Llaves Mezcladora Lavabo,09-06,09
+C09.05,Llaves Mezcladora Cocina,09-05,09
+C06.07,Llaves de Lavandería y Jardín,06-07,06
+C02.08,Llaves de Control para Gas,02-08,02
+C01.14,Llaves de Control para Agua,01-14,01
+C09.04,Llave Mezcladora para Regadera,09-04,09
+C10.04,Kit Extracción,10-04,10
+C04.02,Juego de Herrajes,04-02,04
+C07.04,Jarras Filtradoras,07-04,07
+C06.06,Herramientas y Accesorios,06-06,06
+C13.09,Herramientas y Accesorios,06-06,06
+C09,Grifería y Regaeras,09,COFLEX
+C06.05,Flotador para Tinaco,06-05,06
+C03.06,Fittings para Lavavajilla,03-06,03
+C07,Filtros para Agua,07,COFLEX
+C07.06,Exteriores,07-06,07
+C10,Ductos para Extracción de Aire,10,COFLEX
+C10.03,Ductos,10-03,10
+C10.02,Ducto Conector,10-02,10
+C08,Duchas Eléctricas,08,COFLEX
+C08.02,Duchas Eléctricas,08,COFLEX
+C11,Destapacaños,11,COFLEX
+C03.03,Contras para Lavabo,03-03,03
+C03.02,Contracanastas,03-02,03
+C13.03,Conexiones Rápidas Universales Latón,13-03,13
+C06.04,Conexiones Rápida Universales (CRU),06-04,06
+C13.02,Conexiones Rápidas PEX,13-02,13
+C02.07,Conexiones para Gas,02-07,02
+C13.05,Conexiones Espiga PPSU,13-05,13
+C13.04,Conexiones Espiga Latón,13-04,13
+C13.06,Conexiones Especiales,13-06,13
+C06.03,Conexiones de Latón de Compresión para Agua,06-03,06
+C12.04,Conexiones Compresión UTC,12-04,12
+C12.02,Conexiones Compresión Multicapa Agua,12-02,12
+C12.03,Conexiones Compresión IPS-PEAD Agua,12-03,12
+C14.02,Conexiones Compresión Multicapa Gas,14-02,14
+C01,Conectores Flexibles y Llaves de Control para Agua,01,COFLEX
+C01.13,Conector Usos Especiales,01-13,01
+C01.12,Conector Sanitario,01-12,01
+C02.06,Conector Pig tail,02-06,02
+C01.17,Conector OEM,01-17,01
+C01.11,Conector Monomando,01-11,01
+C01.10,Conector Medidor,01-10,01
+C01.09,Conector Lavavajillas,01-09,01
+C01.08,Conector Lavadora,01-08,01
+C01.07,Conector Lavabo,01-07,01
+C01.06,Conector Ice maker,01-06,01
+C01.05,Conector Hidro,01-05,01
+C02.05,Conector Gas Doméstico,02-05,02
+C02.04,Conector Gas Corrugado,02-04,02
+C02.03,Conector Gas Comercial,02-03,02
+C02.02,Conector Gas Básico,02-02,02
+C01.04,Conector Fregadero,01-04,01
+C05.02,Coladeras,05-02,05
+C06.02,Cintas Selladoras y Accesorios para Tubería,06-02,06
+C11.03,Cinta Plana,11-03,11
+C04.01,Bridas y Cuellos,04-01,04
+C11.02,Bombas,11-02,11
+01LI01,01.03.BOILER LINEA PREMIUM,01-03,01
+C01.03,Boiler Línea Premium,01-03,01
+C01.02,Boiler Línea Básica,01-02,01
+C11.01,Barreno,11-01,11
+C07.02,Bajo Cubierta,07-02,07
+C04.07,Asientos,04-07,04
+C09.03,Aireadores,09-03,09
+C05.01,Acoples Drenaje,05-01,05
+C06.01,Acoples de Reparación para Tubería,06-01,06
+C04.08,Accesorios WC,04-08,04
+C09.08,Accesorios Regaderas Tradicionales,09-08,09
+C09.02,Accesorios Regaderas,09-02,09
+C03.07,Accesorios para Lavadora,03-07,03
+C03.01,Accesorios para Lavabo / Fregadero,03-01,03
+C02.01,Accesorios para Gas,02-01,02
+C01.01,Accesorios para Conectores y Llaves de Control,01-01,01
+C09.01,Accesorios para Baño,09-01,09
+C10.01,Accesorios Ductos,10-01,10
+C08.01,Accesorios Duchas,08-01,08

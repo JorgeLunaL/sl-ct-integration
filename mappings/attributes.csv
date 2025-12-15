@@ -1,0 +1,28 @@
+sl_attribute,sl_title,ct_attribute,ct_type,required,notes
+prod_ref,SKU,sku,text,true,Identificador único - usado como key en CT (NO es atributo)
+prod_title,Nombre Comercial,name,ltext,true,Nombre del producto en es-MX (NO es atributo)
+prod_description,Nombre Facturación,localized_sku,ltext,false,Nombre para facturación -> localized_sku
+prod_descripcioncomerc,Descripción comercial,description,ltext,false,Descripción larga (campo nativo CT)
+prod_caracteristicastecni,Características técnicas,technical_characteristics,text,false,Especificaciones técnicas
+prod_usosyrecomendacio,Usos y recomendaciones,recommendations,text,false,Instrucciones de uso
+prod_atributos,Atributos,attributes,text,false,Atributos del producto
+prod_marcacomercial,Marca Comercial,brand,text,false,Marca del producto (COFLEX)
+prod_codigodebarrase,Código de barras each,code_bar_each,text,false,Código de barras individual
+prod_codigodebarrasmas,Código de Barras Master,code_bar_master,text,false,Código de barras caja master
+prod_garantia,Garantía,warranty,number,false,Años de garantía
+prod_patentes,Patentes,patents,text,false,Números de patente
+prod_multiplodecompra,Múltiplo de compra,multiple,number,false,Cantidad mínima de compra
+prod_unidaddemedida,Unidad de medida,measurement_unit,text,false,Unidad de venta
+prod_pesokgempaqueindivid,Peso Individual (kg),individual_weight,number,false,Peso unitario en kg
+prod_largoempaquemas,Largo Individual,individual_length,number,false,Largo en cm
+prod_anchoempaquemas,Ancho Individual,individual_width,number,false,Ancho en cm
+prod_alturaindividual,Altura Individual,individual_height,number,false,Altura en cm
+prod_pesomasterkg,Peso Master (kg),master_weight,number,false,Peso caja master en kg
+prod_largomaster,Largo Master,master_length,number,false,Largo caja master en cm
+prod_anchomaster,Ancho Master,master_width,number,false,Ancho caja master en cm
+prod_alturaempaquemas,Altura Master,master_height,number,false,Altura caja master en cm
+prod_certificaciones,Certificaciones,certifications,text,false,URL o texto de certificaciones
+prod_instructivo,Instructivo,instructive,text,false,URL del instructivo
+prod_fichadeproducto,Ficha de producto,product_sheet,text,false,URL de la ficha técnica PDF
+prod_folleto,Landing page / Folleto,folleto,text,false,URL landing page o folleto
+prod_contenidoenriquec,Contenido enriquecido,enriched_image_url,text,false,URL contenido multimedia

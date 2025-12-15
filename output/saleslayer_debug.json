@@ -1,0 +1,65 @@
+{
+  "/info": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/schema": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/fields": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/fields/products": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/fields/categories": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/fields/product_formats": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/lists": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/products": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  },
+  "/categories": {
+    "status": 404,
+    "dataType": "string",
+    "isArray": false,
+    "keys": null,
+    "sampleData": ""
+  }
+}
