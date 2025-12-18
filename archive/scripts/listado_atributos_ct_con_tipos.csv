@@ -1,0 +1,90 @@
+Atributo,Tipo,Fuente,Label_UI,ProductTypes
+key,String (system),system,,
+name.es-MX,LocalizedString (system),system,,
+productType.key,Reference<ProductType> (system),system,,
+productType.typeId,String (system),system,,
+description.es-MX,LocalizedString (system),system,,
+categories,Array<Reference<Category>> (system),system,,
+categoryOrderHints,CategoryOrderHints (system),system,,
+priceMode,Enum (system),system,,
+taxCategory.key,Reference<TaxCategory> (system),system,,
+taxCategory.typeId,String (system),system,,
+state.key,Reference<State> (system),system,,
+state.typeId,String (system),system,,
+id,String (system),system,,
+searchKeywords.es-MX,SearchKeywords (system),system,,
+slug.es-MX,LocalizedString (system),system,,
+metaTitle.es-MX,LocalizedString (system),system,,
+metaDescription.es-MX,LocalizedString (system),system,,
+metaKeywords.es-MX,LocalizedString (system),system,,
+createdAt,DateTime (system),system,,
+lastModifiedAt,DateTime (system),system,,
+published,Boolean (system),system,,
+hasStagedChanges,Boolean (system),system,,
+variants.key,String (variant),system,,
+variants.sku,String (variant),system,,
+variants.id,Number (variant),system,,
+variants.images.url,String (variant.image),system,,
+variants.images.label,String (variant.image),system,,
+variants.images.dimensions.w,Number (variant.image),system,,
+variants.images.dimensions.h,Number (variant.image),system,,
+attributes.sku_prefix,Text,attribute,SKU con prefijo,coflex-product
+attributes.code_bar_each,Text,attribute,Código de barras each,coflex-product
+attributes.code_bar_master,Text,attribute,Código de barras master,coflex-product
+attributes.brand,Text,attribute,Marca,coflex-product
+attributes.attributes,Text,attribute,Atributos,coflex-product
+attributes.technical_characteristics,Text,attribute,Características técnicas,coflex-product
+attributes.recommendations,Text,attribute,Usos y recomendaciones,coflex-product
+attributes.patents,Text,attribute,Patentes,coflex-product
+attributes.certifications,Text,attribute,Certificaciones,coflex-product
+attributes.warranty,Number,attribute,Garantía,coflex-product
+attributes.multiple,Number,attribute,Múltiplo de compra,coflex-product
+attributes.measurement_unit,Text,attribute,Unidad de medida,coflex-product
+attributes.individual_length,Number,attribute,Largo individual,coflex-product
+attributes.individual_width,Number,attribute,Ancho individual,coflex-product
+attributes.individual_height,Number,attribute,Altura individual,coflex-product
+attributes.individual_weight,Number,attribute,Peso individual (Kg),coflex-product
+attributes.master_length,Number,attribute,Largo master,coflex-product
+attributes.master_width,Number,attribute,Ancho master,coflex-product
+attributes.master_height,Number,attribute,Altura master,coflex-product
+attributes.master_weight,Number,attribute,Peso master (Kg),coflex-product
+attributes.product_sheet,Text,attribute,Ficha de producto,coflex-product
+attributes.instructive,Text,attribute,Instructivo,coflex-product
+attributes.folleto,Text,attribute,Folleto,coflex-product
+attributes.poster,Text,attribute,Poster,coflex-product
+attributes.exhibitor,Text,attribute,Exhibidor,coflex-product
+attributes.new_product,Boolean,attribute,Producto nuevo,coflex-product
+attributes.in_promotion,Boolean,attribute,En promoción,coflex-product
+attributes.authorized,Boolean,attribute,Autorizado para venta,coflex-product
+attributes.order_made,Boolean,attribute,Sobre pedido,coflex-product
+attributes.days_to_supply,Number,attribute,Días para surtir,coflex-product
+attributes.stock_out,Boolean,attribute,Stock out,coflex-product
+attributes.available_date,Date,attribute,Fecha de disponibilidad,coflex-product
+attributes.undefined,Boolean,attribute,Indefinido,coflex-product
+attributes.sustitutos.*.key,Set<Reference<product>> → *.key,attribute,Sustitutos,coflex-product
+attributes.sustitutos.*.typeId,Set<Reference<product>> → *.typeId,attribute,Sustitutos,coflex-product
+attributes.complementarios.*.key,Set<Reference<product>> → *.key,attribute,Complementarios,coflex-product
+attributes.complementarios.*.typeId,Set<Reference<product>> → *.typeId,attribute,Complementarios,coflex-product
+attributes.localized_sku.es-MX,LocalizedText → es-MX,attribute,SKU localizado,coflex-product
+attributes.improved,Boolean,attribute,Producto mejorado,coflex-product
+attributes.featured,Boolean,attribute,Destacado,coflex-product
+attributes.nuevo_mejorado,Boolean,attribute,Nuevo_Mejorado,coflex-product
+attributes.suggested_price.centAmount,Money → centAmount,attribute,Precio sugerido,coflex-product
+attributes.suggested_price.currencyCode,Money → currencyCode,attribute,Precio sugerido,coflex-product
+attributes.suggested_price.type,Money → type,attribute,Precio sugerido,coflex-product
+attributes.suggested_price.fractionDigits,Money → fractionDigits,attribute,Precio sugerido,coflex-product
+attributes.wholesale_price.centAmount,Money → centAmount,attribute,Precio mayoreo,coflex-product
+attributes.wholesale_price.currencyCode,Money → currencyCode,attribute,Precio mayoreo,coflex-product
+attributes.wholesale_price.type,Money → type,attribute,Precio mayoreo,coflex-product
+attributes.wholesale_price.fractionDigits,Money → fractionDigits,attribute,Precio mayoreo,coflex-product
+attributes.volume,Number,attribute,Volumen,coflex-product
+attributes.noticoflex_badge,Boolean,attribute,Noticoflex badge,coflex-product
+attributes.enriched_image_url,Text,attribute,Imagen de contenido enriquecido,coflex-product
+variants.assets.key,String (variant.asset),system,,
+variants.assets.name.es-MX,LocalizedString (variant.asset),system,,
+variants.assets.description.es-MX,LocalizedString (variant.asset),system,,
+variants.assets.sources.key,String (variant.asset.source),system,,
+variants.assets.sources.uri,String (variant.asset.source),system,,
+variants.assets.sources.dimensions.w,Number (variant.asset.source),system,,
+variants.assets.sources.dimensions.h,Number (variant.asset.source),system,,
+variants.assets.tags,Array<String> (variant.asset),system,,

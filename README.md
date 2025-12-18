@@ -194,16 +194,25 @@ SMTP_SUBJECT_PREFIX=[sl-ct-integration]
 
 ## Deploy en GCP
 
-Ver la guía completa en [docs/DEPLOY_GCP.md](docs/DEPLOY_GCP.md).
+### Opción 1: Cloud Run Jobs (Recomendado) ⭐
 
-### Resumen rápido
+Serverless, pago por uso (~$3-6 USD/mes). Ideal para sincronizaciones programadas.
+
+- **[Guía paso a paso para video](docs/DEPLOY_CLOUD_RUN.md)** - Tutorial "for dummies" con guión detallado
+- **[README técnico Cloud Run](docs/README_CLOUD_RUN.md)** - Referencia rápida de comandos
 
 ```bash
-# 1. Crear VM en Compute Engine (e2-micro es suficiente)
-# 2. Instalar Node.js 18+
-# 3. Clonar repositorio y configurar .env
-# 4. Ejecutar con PM2 o systemd
+# Resumen: construir imagen y crear job
+gcloud builds submit --tag us-central1-docker.pkg.dev/$PROJECT_ID/sl-ct-repo/sl-ct-integration
+gcloud run jobs create sl-ct-sync --image ... --set-env-vars "..."
+gcloud scheduler jobs create http sl-ct-sync-hourly --schedule "0 * * * *" ...
+```
 
+### Opción 2: Compute Engine (VM)
+
+VM tradicional con PM2. Ver [docs/DEPLOY_GCP.md](docs/DEPLOY_GCP.md).
+
+```bash
 # Con PM2:
 npm install -g pm2
 pm2 start scripts/syncScheduler.js --name sl-ct-sync
